@@ -1,0 +1,2 @@
+"planned_cohort_replicates","checkpoint_replicates","planned_method_estimate_rows","actual_method_estimate_rows","planned_range_rows","actual_range_rows","all_planned_replicates_present","scope","statistical_CI_computed"
+800,800,16000,16000,8000,8000,TRUE,"all",FALSE

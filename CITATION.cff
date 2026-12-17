@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it together with the accompanying manuscript."
+title: "A Threshold Early-Warning Framework for Disease Progression in Biopsy-Graded Diseases"
+type: software
+authors:
+  - family-names: Tang
+    given-names: Yunfei
+  - family-names: Han
+    given-names: Tuyu
+  - family-names: Sun
+    given-names: Wenyuan
+license: MIT
+keywords:
+  - misclassification
+  - grading threshold
+  - cross-grade threshold
+  - survival analysis
+  - primary biliary cholangitis

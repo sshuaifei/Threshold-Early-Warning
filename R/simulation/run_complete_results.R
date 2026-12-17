@@ -1,0 +1,5 @@
+.file <- tryCatch(sys.frame(1)$ofile,error=function(e)NULL)
+if(is.null(.file))stop('This module must be sourced.')
+.cr_script_dir <- dirname(normalizePath(.file,mustWork=TRUE))
+for(.module in c('model.R','analysis.R','summaries.R','report.R'))
+    sys.source(file.path(.cr_script_dir,.module),envir=.GlobalEnv)

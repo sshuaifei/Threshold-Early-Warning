@@ -1,0 +1,16 @@
+entry <- tryCatch(sys.frame(1)$ofile,error=function(e)NULL)
+args <- if(is.null(entry))commandArgs(trailingOnly=TRUE)else character()
+if(is.null(entry)) {
+    files <- grep("^--file=",commandArgs(),value=TRUE)
+    if(length(files))entry <- sub("^--file=","",files[1L])
+}
+if(is.null(entry))stop("Run with Rscript or source this file with UTF-8 encoding.")
+root <- dirname(normalizePath(entry,mustWork=TRUE))
+source(file.path(root,"R","project.R"),encoding="UTF-8")
+sim <- project_namespace(root,'simulation')
+app <- project_namespace(root,'application')
+d <- sim$archived_simulation_results(root)
+a <- list(dense=list(thresholds=app$read_threshold_archive(root,'grid')))
+graphics <- project_graphics(root)
+graphics$draw_simulation_figure(sim$simulation_figure_data(d),file.path(root,'outputs','report','figures','Figure_1'))
+graphics$draw_application_figure(app$application_figure_data(a),file.path(root,'outputs','report','figures','Figure_2'))

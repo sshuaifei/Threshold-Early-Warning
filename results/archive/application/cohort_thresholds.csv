@@ -1,0 +1,10 @@
+pi,grade,t,t_status,H,H_status
+0.00,1,-1.2585219664914484,ok,NA,no_supported_fit
+0.00,2,-0.75309965986056782,ok,-1.0087388494835348,profile_candidate
+0.00,3,NA,ok,1.2634679398153774,profile_candidate
+0.20,1,-1.1767006951866013,ok,NA,no_supported_fit
+0.20,2,-0.70223622165777899,ok,-0.84417368589291364,profile_candidate
+0.20,3,NA,ok,1.2634679398153774,profile_candidate
+0.53,1,-1.1529535259327677,ok,-1.3100560511804282,profile_candidate
+0.53,2,-0.49676166920616893,ok,-0.84346235731984731,profile_candidate
+0.53,3,NA,ok,1.482255464912031,profile_at_supported_edge
